@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demostración educativa de un sistema de votación para el cantón Gonzanamá.">
+  <title>Votaciones Gonzanamá 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-mark" aria-hidden="true">G</div>
+    <div>
+      <p class="eyebrow">Proyecto demostrativo</p>
+      <h1>Votaciones Gonzanamá 2026</h1>
+      <p class="subtitle">Cantón Gonzanamá · Loja · Ecuador</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice" role="note">
+      <strong>Importante:</strong> Esta página es una demostración educativa, no es una plataforma oficial
+      ni está conectada al CNE. Los nombres y opciones son ficticios. Los votos de prueba se guardan
+      únicamente en este navegador y no constituyen resultados electorales reales.
+    </section>
+
+    <section class="intro">
+      <h2>Simulador de votación ciudadana</h2>
+      <p>Selecciona una opción ficticia para conocer cómo funcionaría una papeleta digital de prueba.</p>
+    </section>
+
+    <section class="ballot card" aria-labelledby="ballot-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Papeleta de práctica</p>
+          <h2 id="ballot-title">Alcaldía (ejercicio simulado)</h2>
+        </div>
+        <span class="pill">Voto de prueba</span>
+      </div>
+
+      <form id="vote-form">
+        <fieldset>
+          <legend>Elige una opción</legend>
+          <label class="candidate">
+            <input type="radio" name="candidate" value="Opción A" required>
+            <span class="candidate-letter">A</span>
+            <span class="candidate-info"><strong>Opción A</strong><small>Lista ficticia 01</small></span>
+          </label>
+          <label class="candidate">
+            <input type="radio" name="candidate" value="Opción B">
+            <span class="candidate-letter">B</span>
+            <span class="candidate-info"><strong>Opción B</strong><small>Lista ficticia 02</small></span>
+          </label>
+          <label class="candidate">
+            <input type="radio" name="candidate" value="Voto en blanco">
+            <span class="candidate-letter blank">—</span>
+            <span class="candidate-info"><strong>Voto en blanco</strong><small>Opción de práctica</small></span>
+          </label>
+        </fieldset>
+        <button class="button button-primary" type="submit">Registrar voto de prueba</button>
+        <p id="vote-message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="results card" aria-labelledby="results-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Conteo local</p>
+          <h2 id="results-title">Resultados de esta demostración</h2>
+        </div>
+        <span class="total" id="total-votes">0 votos</span>
+      </div>
+      <div id="results-list" class="results-list"></div>
+      <div class="results-actions">
+        <button class="button button-secondary" id="reset-button" type="button">Reiniciar demostración</button>
+      </div>
+      <p class="small-print">El conteo solo existe en el almacenamiento local de este dispositivo/navegador. No se comparte con otros usuarios.</p>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card">
+        <h3>Participación responsable</h3>
+        <p>Antes de una elección real, consulta información y candidaturas únicamente en canales oficiales.</p>
+      </article>
+      <article class="info-card">
+        <h3>Sobre el proyecto</h3>
+        <p>Interfaz de ejemplo creada para practicar HTML, CSS y JavaScript y aprender a publicar un sitio web.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 · Proyecto educativo · Gonzanamá, Loja, Ecuador</p>
+  </footer>
+</body>
+</html>
